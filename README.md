@@ -42,7 +42,7 @@ El token se envía en el encabezado `Authorization: Bearer <token>`.
 ```bash
 pip install -r requirements-dev.txt
 ruff check .
-pytest
+python -m pytest
 ```
 
 Las pruebas usan `mongomock`, así que no necesitan MongoDB. GitHub Actions las corre en cada push y pull request.
